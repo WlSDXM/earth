@@ -14,12 +14,19 @@
 ##  Features
 
 ### Visual Modes
-- **Kana (Katakana)**, **ASCII**, and **Dither** rendering
+- **Kana (Katakana)**, **ASCII**, **Dither**, and **Native** (ZigZag FM's own map with every effect on top)
 - **CRT mode**, **Glitch mode**, **Matrix rain**, and **Shockwave** effects
+- Island and genre names always stay crisp on top of the effects
 
 ### Ocean & Atmosphere
-- Wave effects and shoreline rendering
-- Fog banks and a full day/night cycle with a moon
+- **Ocean looks** — Dark (night sea), Aurora, Lagoon, Reef, and Real (satellite-style open ocean)
+- **Realistic surf** — waves bend around every coast, break in sets, and leave foam and swash on the shore
+- **Wave speed** slider
+- **Caustics** — sunlight dancing on the sea bed in the shallows
+- **Bioluminescence** — breaking waves and your wake glow blue, with drifting sparks
+- **Clouds** — drifting over the sea and islands, casting shadows
+- **Rain** — light, medium, heavy, or heavy with lightning: ripples on the water, splashes on land
+- Fog banks, storms, a whirlpool, and a full day/night cycle with a moon
 - Seagulls circling above your boat
 
 ### Gameplay & Interactivity
@@ -28,6 +35,11 @@
 - **Sea life** — whales, dolphins, sharks, turtles, octopuses, and the occasional kraken appear on the map; wildlife reacts to your boat
 - **Encounters** — whirlpools, icebergs, floating bottles, and treasure can show up as you sail
 - **Audio-reactive visuals** — effects respond to whatever's playing
+
+### Music Visualizers
+- **Bars**, **Layered bars**, **Sine waves**, **Ridgeline**, **Ocean**, **Scope**, **Waterfall**, **Kana columns**, and **Kana matrix**
+- **Visualizer colours** — presets (ocean, sunset, neon, vaporwave, fire, forest, sakura, gameboy, mono, matrix), match your ocean look, or pick your own three colours
+- Colours can stay still, shift on every beat, slowly drift, or glow with the bass
 
 ##  Performance & Display Settings
 
@@ -50,8 +62,9 @@ This shader shrinks the map into a grid, averages the colors, and renders ASCII,
 ##  Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
-2. Install the script from this repo: **(https://github.com/WlSDXM/earth/releases/tag/v2.8.9)**
-3. Open [ZigZag FM](https://www.zig-zag.fm/) and set sail.
+2. Install the script from this repo: **(https://github.com/WlSDXM/earth/releases/tag/v2.18.2)**
+3. Press **Alt+Q** (Mac: **Option+Q**) for the settings panel. See the hotkey sheets for Windows and Mac in the release.
+4. Open [ZigZag FM](https://www.zig-zag.fm/) and set sail.
 
 ##  License
 
