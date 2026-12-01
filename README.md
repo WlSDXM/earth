@@ -2,14 +2,16 @@
 
 > A living ocean for [ZigZag FM](https://www.zig-zag.fm/): Kana/ASCII/dither visuals, sonar, fishing, sea life, and more. Userscript for Tampermonkey.
 
+Video
+
+[earth on ZigZag FM, watch on YouTube](https://www.youtube.com/watch?v=AYRe6GeLvKg)
+
 ## Screenshots
 
-<img width="1270" height="614" alt="Screenshot 2026-11-13 021737" src="https://github.com/user-attachments/assets/c7c0ddcf-8a07-4deb-ad51-232c3054c8e9" />
 <img width="2557" height="1240" alt="sssalt" src="https://github.com/user-attachments/assets/356e5a57-e7fd-4a13-86e9-2f976bd42d07" />
 <img width="1675" height="955" alt="Screenshot 2026-11-13 220858" src="https://github.com/user-attachments/assets/cd826dbe-8360-4e3a-9af5-1ce72e72fe2e" />
 <img width="1916" height="912" alt="Screenshot 2026-11-19 123439" src="https://github.com/user-attachments/assets/4e76bd1e-0306-4eb9-a7e8-29478558ae94" />
 <img width="1915" height="911" alt="Screenshot 2026-11-19 124507" src="https://github.com/user-attachments/assets/f91e4cd6-b268-4751-9a99-0106cd978b6e" />
-<img width="967" height="725" alt="Screenshot_2026-11-19_at_10 01 10" src="https://github.com/user-attachments/assets/26cd820e-acd9-4d8f-9c79-a39bc267e7a3" />
 
 ##  Features
 
