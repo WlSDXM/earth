@@ -9,14 +9,14 @@ Video
 ## Screenshots
 
 <img width="2557" height="1240" alt="sssalt" src="https://github.com/user-attachments/assets/356e5a57-e7fd-4a13-86e9-2f976bd42d07" />
-<img width="1675" height="955" alt="Screenshot 2026-11-13 220858" src="https://github.com/user-attachments/assets/cd826dbe-8360-4e3a-9af5-1ce72e72fe2e" />
-<img width="1916" height="912" alt="Screenshot 2026-11-19 123439" src="https://github.com/user-attachments/assets/4e76bd1e-0306-4eb9-a7e8-29478558ae94" />
 <img width="1918" height="1029" alt="Screenshot 2026-12-02 045827" src="https://github.com/user-attachments/assets/2b39dd88-1857-4305-9dfb-1392a7073691" />
 <img width="1911" height="895" alt="Screenshot 2026-12-02 052653" src="https://github.com/user-attachments/assets/a2a474ce-7044-4cbb-a4a1-48ce6315953b" />
 <img width="1911" height="892" alt="Screenshot 2026-12-02 052754" src="https://github.com/user-attachments/assets/9e562560-a568-416a-bf39-7a1d6c9eb7f3" />
 <img width="1911" height="884" alt="Screenshot 2026-12-02 052924" src="https://github.com/user-attachments/assets/f8b47ce9-7f7d-47df-ab73-6ff9157eacaf" />
 <img width="1909" height="884" alt="Screenshot 2026-12-02 052833" src="https://github.com/user-attachments/assets/34e0abe2-4ba8-48c2-ac01-47c471cb6629" />
 <img width="1916" height="884" alt="Screenshot 2026-12-02 052855" src="https://github.com/user-attachments/assets/03a77279-ad1b-4a5a-81c0-5f7ebcf308e2" />
+<img width="1675" height="955" alt="Screenshot 2026-11-13 220858" src="https://github.com/user-attachments/assets/cd826dbe-8360-4e3a-9af5-1ce72e72fe2e" />
+<img width="1916" height="912" alt="Screenshot 2026-11-19 123439" src="https://github.com/user-attachments/assets/4e76bd1e-0306-4eb9-a7e8-29478558ae94" />
 
 ##  Features
 
