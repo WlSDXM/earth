@@ -17,6 +17,9 @@ Video
 <img width="1916" height="884" alt="Screenshot 2026-12-02 052855" src="https://github.com/user-attachments/assets/03a77279-ad1b-4a5a-81c0-5f7ebcf308e2" />
 <img width="1675" height="955" alt="Screenshot 2026-11-13 220858" src="https://github.com/user-attachments/assets/cd826dbe-8360-4e3a-9af5-1ce72e72fe2e" />
 <img width="1916" height="912" alt="Screenshot 2026-11-19 123439" src="https://github.com/user-attachments/assets/4e76bd1e-0306-4eb9-a7e8-29478558ae94" />
+<img width="1586" height="953" alt="Screenshot 2026-12-05 133048" src="https://github.com/user-attachments/assets/ea1041a3-0b08-4c20-a0dd-b5b15c9a76e8" />
+
+
 
 ##  Features
 
