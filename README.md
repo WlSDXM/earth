@@ -24,6 +24,7 @@ Video
 - **Kana (Katakana)**, **ASCII**, **Dither**, and **Native** (ZigZag FM's own map with every effect on top)
 - **CRT mode**, **Glitch mode**, **Matrix rain**, and **Shockwave** effects
 - Island and genre names always stay crisp on top of the effects
+- **Relief shading** — islands lit like a relief map, with bright coasts facing the light and soft shadows on the far side
 
 ### Ocean & Atmosphere
 - **Ocean looks** — Dark (night sea), Aurora, Lagoon, Reef, and Real (satellite-style open ocean)
@@ -34,6 +35,7 @@ Video
 - **Clouds** — drifting over the sea and islands, casting shadows
 - **Rain** — light, medium, heavy, or heavy with lightning: ripples on the water, splashes on land
 - Fog banks, storms, a whirlpool, and a full day/night cycle with a moon
+- **Golden hour** — warm low sunlight at sunrise and sunset, with a glittering path of light on the sea
 - Seagulls circling above your boat
 
 ### Gameplay & Interactivity
@@ -69,7 +71,8 @@ This shader shrinks the map into a grid, averages the colors, and renders ASCII,
 ##  Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
-2. Install the script from this repo: **(https://github.com/WlSDXM/earth/releases/tag/v2.18.2)**
+2. Install the script from this repo: **(https://github.com/WlSDXM/earth/releases/tag/v2.20.2](https://github.com/WlSDXM/earth/releases/tag/v2.20.2)**
+2. Install the script from this repo: ****
 3. Press **Alt+Q** (Mac: **Option+Q**) for the settings panel. See the hotkey sheets for Windows and Mac in the release.
 4. Open [ZigZag FM](https://www.zig-zag.fm/) and set sail.
 
