@@ -27,7 +27,7 @@ Video
 - **CRT mode**, **Glitch mode**, **Matrix rain**, and **Shockwave** effects
 - Island and genre names always stay crisp on top of the effects
 - **Relief shading** — islands lit like a relief map, with bright coasts facing the light and soft shadows on the far side
-- **Mountains** — turn the islands from rolling hills into peaks and ridges, with a little snow on the highest summits
+- **Mountains** — turn the islands from rolling hills into peaks and ridges (optional snowy peaks)
 
 ### Ocean & Atmosphere
 - **Ocean looks** — Dark (night sea), Aurora, Lagoon, Reef, and Real (satellite-style open ocean)
@@ -74,7 +74,7 @@ This shader shrinks the map into a grid, averages the colors, and renders ASCII,
 ##  Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
-2. Install the script from this repo: **https://github.com/WlSDXM/earth/releases/tag/v2.22.1**
+2. Install the script from this repo: **https://github.com/WlSDXM/earth/releases/tag/v2.22.2**
 3. Press **Alt+Q** (Mac: **Option+Q**) for the settings panel. See the hotkey sheets for Windows and Mac in the release.
 4. Open [ZigZag FM](https://www.zig-zag.fm/) and set sail.
 
