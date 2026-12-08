@@ -74,7 +74,7 @@ This shader shrinks the map into a grid, averages the colors, and renders ASCII,
 ##  Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser.
-2. Install the script from this repo: **https://github.com/WlSDXM/earth/releases/tag/v2.22.2**
+2. Install the script from this repo: **https://github.com/WlSDXM/earth/releases/tag/v2.22.3**
 3. Press **Alt+Q** (Mac: **Option+Q**) for the settings panel. See the hotkey sheets for Windows and Mac in the release.
 4. Open [ZigZag FM](https://www.zig-zag.fm/) and set sail.
 
